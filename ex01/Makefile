@@ -6,11 +6,11 @@
 #    By: aisaev <aisaev@student.42heilbronn.de>     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/04/20 09:44:56 by aisaev            #+#    #+#              #
-#    Updated: 2026/04/20 09:57:42 by aisaev           ###   ########.fr        #
+#    Updated: 2026/04/20 14:17:10 by aisaev           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = span
+NAME = ex01
 
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -std=c++11
